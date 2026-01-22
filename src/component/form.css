@@ -1,0 +1,97 @@
+/* Center the form and give it a card-like look */
+main {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: black;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Form headings */
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: grey;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: grey;
+}
+
+/* Step info */
+p {
+  text-align: center;
+  font-weight: bold;
+  color: grey;
+}
+
+/* Inputs and selects styling */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+input:focus, select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Fieldset and radio buttons */
+fieldset {
+  border: none;
+  margin: 10px 0;
+}
+
+fieldset label {
+  margin-right: 15px;
+}
+
+label input[type="radio"] {
+  margin-right: 5px;
+}
+
+/* Buttons styling */
+button {
+  padding: 10px 20px;
+  margin: 10px 5px 0 0;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Error messages */
+
+span {
+  color: red;
+  font-size: 12px;
+  display: block;
+  margin-top: 2px;
+}
+
+
+pre {
+  background-color: black;
+  padding: 15px;
+  border-radius: 5px;
+  font-size: 14px;
+  overflow-x: auto;
+}
+
+section {
+  margin-bottom: 20px;
+}
